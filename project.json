@@ -1,0 +1,23 @@
+{
+  "overview": "SristyX is a premium event management platform where organizers can create and manage events, participants can discover and register, and judges can review submissions. Features a dark glassmorphism UI with green accents, multi-step registration, approval workflows, and an organizer dashboard.",
+  "features": [
+    "Event listing with search and filter by registration type",
+    "Multi-step registration form with personal info, portfolio, and payment details",
+    "Approval workflow — Approved, Pending, Rejected statuses",
+    "Organizer dashboard with stats and registration management",
+    "Capacity management with real-time seats-left tracking",
+    "Dark glassmorphism UI with Framer Motion animations",
+    "User roles: Organizer, Participant, Judge",
+    "About and Contact pages with FAQ section"
+  ],
+  "category": "events-community",
+  "tags": [
+    "events",
+    "hackathon",
+    "registration",
+    "dashboard",
+    "organizer",
+    "dark-theme"
+  ],
+  "last_updated": "2026-04-19T10:36:03.676Z"
+}

@@ -1,0 +1,20 @@
+import type { ReactNode } from "react";
+import Footer from "./Footer";
+import Navbar from "./Navbar";
+
+interface LayoutProps {
+  children: ReactNode;
+}
+
+export default function Layout({ children }: LayoutProps) {
+  return (
+    <div
+      className="min-h-screen flex flex-col dot-grid"
+      style={{ backgroundColor: "#080d1a" }}
+    >
+      <Navbar />
+      <main className="flex-1 flex flex-col">{children}</main>
+      <Footer />
+    </div>
+  );
+}
